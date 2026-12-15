@@ -24,6 +24,16 @@ jobs:
       - name: Compilar APK
         run: java -jar apktool.jar b . -o N64oid_unsigned.apk
 
+      - name: Compilar RomPicker (Java para dex)
+        run: |
+          ANDROID_JAR=$(ls $ANDROID_HOME/platforms/*/android.jar | sort -V | tail -1)
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          mkdir -p jbuild/classes
+          javac --release 8 -cp "$ANDROID_JAR" -d jbuild/classes tools/javasrc/com/androidemu/n64/RomPicker.java
+          "$BT/d8" --min-api 21 --lib "$ANDROID_JAR" --output jbuild $(find jbuild/classes -name '*.class')
+          mv jbuild/classes.dex jbuild/classes2.dex
+          (cd jbuild && zip -q ../N64oid_unsigned.apk classes2.dex)
+
       - name: Assinar APK
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}

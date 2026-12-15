@@ -83,7 +83,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v2, "Sem acesso a esta pasta (listFiles nulo)"
+    const-string v2, "Sem acesso. Toque nos 3 pontinhos e em Procurar ROMs"
 
     const/4 v3, 0x1
 

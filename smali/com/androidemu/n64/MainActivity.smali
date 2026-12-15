@@ -215,6 +215,16 @@
     .end packed-switch
 .end method
 
+.method protected onActivityResult(IILandroid/content/Intent;)V
+    .locals 0
+
+    invoke-super {p0, p1, p2, p3}, Lcom/androidemu/n64/FileChooser;->onActivityResult(IILandroid/content/Intent;)V
+
+    invoke-static {p0, p1, p2, p3}, Lcom/androidemu/n64/RomPicker;->onResult(Landroid/app/Activity;IILandroid/content/Intent;)V
+
+    return-void
+.end method
+
 .method protected onCreate(Landroid/os/Bundle;)V
     .locals 3
 
@@ -397,6 +407,8 @@
 
     invoke-super {p0, p1}, Lcom/androidemu/n64/FileChooser;->onCreateOptionsMenu(Landroid/view/Menu;)Z
 
+    invoke-static {p1}, Lcom/androidemu/n64/RomPicker;->addMenu(Landroid/view/Menu;)V
+
     iget-boolean v0, p0, Lcom/androidemu/n64/MainActivity;->c:Z
 
     if-nez v0, :cond_0
@@ -418,6 +430,17 @@
 .method public onOptionsItemSelected(Landroid/view/MenuItem;)Z
     .locals 2
 
+    invoke-static {p0, p1}, Lcom/androidemu/n64/RomPicker;->onMenu(Landroid/app/Activity;Landroid/view/MenuItem;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_romp
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_romp
     invoke-interface {p1}, Landroid/view/MenuItem;->getItemId()I
 
     move-result v0
