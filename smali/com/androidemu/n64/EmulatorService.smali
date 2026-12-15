@@ -12,7 +12,7 @@
 .end method
 
 .method private a(Landroid/content/Intent;)V
-    .locals 7
+    .locals 8
 
     const v6, 0x7f060001
 
@@ -34,23 +34,27 @@
 
     move-result-object v0
 
-    new-instance v1, Landroid/app/Notification;
-
-    const v2, 0x7f020003
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v3
-
-    invoke-direct {v1, v2, v0, v3, v4}, Landroid/app/Notification;-><init>(ILjava/lang/CharSequence;J)V
-
     new-instance v2, Landroid/content/Intent;
 
     const-class v3, Lcom/androidemu/n64/EmulatorActivity;
 
     invoke-direct {v2, p0, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    invoke-static {p0, v5, v2, v5}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x17
+
+    if-lt v4, v1, :cond_flags0
+
+    const/high16 v7, 0x4000000
+
+    goto :goto_pi
+
+    :cond_flags0
+    const/4 v7, 0x0
+
+    :goto_pi
+    invoke-static {p0, v5, v2, v7}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
 
     move-result-object v2
 
@@ -60,7 +64,63 @@
 
     move-result-object v3
 
-    invoke-virtual {v1, p0, v3, v0, v2}, Landroid/app/Notification;->setLatestEventInfo(Landroid/content/Context;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    const/16 v1, 0x1a
+
+    if-lt v4, v1, :cond_old
+
+    new-instance v1, Landroid/app/NotificationChannel;
+
+    const-string v5, "n64oid"
+
+    const/4 v7, 0x2
+
+    invoke-direct {v1, v5, v3, v7}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+
+    const-string v5, "notification"
+
+    invoke-virtual {p0, v5}, Lcom/androidemu/n64/EmulatorService;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/app/NotificationManager;
+
+    invoke-virtual {v5, v1}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+
+    new-instance v1, Landroid/app/Notification$Builder;
+
+    const-string v5, "n64oid"
+
+    invoke-direct {v1, p0, v5}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    goto :goto_build
+
+    :cond_old
+    new-instance v1, Landroid/app/Notification$Builder;
+
+    invoke-direct {v1, p0}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;)V
+
+    :goto_build
+    const v5, 0x7f020003
+
+    invoke-virtual {v1, v5}, Landroid/app/Notification$Builder;->setSmallIcon(I)Landroid/app/Notification$Builder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v3}, Landroid/app/Notification$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v2}, Landroid/app/Notification$Builder;->setContentIntent(Landroid/app/PendingIntent;)Landroid/app/Notification$Builder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/app/Notification$Builder;->build()Landroid/app/Notification;
+
+    move-result-object v1
 
     invoke-virtual {p0, v6, v1}, Lcom/androidemu/n64/EmulatorService;->startForeground(ILandroid/app/Notification;)V
 
