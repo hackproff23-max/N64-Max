@@ -1,0 +1,14 @@
+version: 3.0.3-dirty
+apkFileName: N64oid_7.2.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 9
+  targetSdkVersion: 12
+versionInfo:
+  versionCode: 72
+  versionName: 7.2
+resourcesInfo:
+  packageId: 127
+  keepRawValues: true

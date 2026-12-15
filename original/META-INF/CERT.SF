@@ -1,0 +1,148 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: SuT0PWbM6fcTMIldVnuMzY3SOiQ=
+
+Name: res/drawable-nodpi-v4/c_buttons.png
+SHA1-Digest: T5smtijv1+UpzoBrZK5KZ98hhbo=
+
+Name: res/drawable-nodpi-v4/analog_stick.png
+SHA1-Digest: 1yRdJ3Aa279JOHLJdRKqYR750N8=
+
+Name: res/layout/cheat_list.xml
+SHA1-Digest: +bVOvT1pTN/ptf0uSFTH6RB9vOs=
+
+Name: res/layout/state_slot_item.xml
+SHA1-Digest: pXGf4UJ/as5RaNQHUVVQxl5GrU8=
+
+Name: res/layout/cheat_list_group.xml
+SHA1-Digest: MGkG5r+19qaUeFJ11MRI2M/UJt4=
+
+Name: res/drawable-nodpi-v4/tz_button_top.png
+SHA1-Digest: 10zvQ6no8tiuNuvprPcHoPawsHo=
+
+Name: res/drawable-nodpi-v4/tl_button_bottom.png
+SHA1-Digest: j1xliZ2sCuGEONY77h5T6ize22E=
+
+Name: assets/mupencheat.txt
+SHA1-Digest: N/9K3iUg/xqS+D/OzaISKTKXJOE=
+
+Name: res/drawable-nodpi-v4/tl_button_top.png
+SHA1-Digest: 2u552IHWWL6Xf3HCSBwBse8aYco=
+
+Name: res/layout/file_chooser.xml
+SHA1-Digest: Dtysp3HuYsV1ASikBISmflefmhU=
+
+Name: res/drawable-hdpi-v4/xperia_icon.png
+SHA1-Digest: 8ZBmT01ocw1bWsqFxFsf/V6BBTg=
+
+Name: res/layout/devicelist_item.xml
+SHA1-Digest: F+tq/pRMOLc8bT3VvIgezE0mDj4=
+
+Name: res/drawable-nodpi-v4/tr_button_bottom.png
+SHA1-Digest: KlVWv8fR7xcXqwaLoImz/F1sqQU=
+
+Name: lib/armeabi-v7a/libn64-video.so
+SHA1-Digest: 4MN5o6Ac17DYu0DMJjNoZ9MfTn4=
+
+Name: res/xml/preferences.xml
+SHA1-Digest: ko6jCWRR1TwQcEkK+WXh7M49oXM=
+
+Name: resources.arsc
+SHA1-Digest: eb9IV0hxrMN5r6GUJ778Fb6EmT8=
+
+Name: res/drawable/ic_menu_refresh.png
+SHA1-Digest: U0F+qM/Fo1NAxFH4rzRij1WEAAA=
+
+Name: res/menu/file_chooser.xml
+SHA1-Digest: 5s42oisMZHXh+oDQyqSVPh0exdk=
+
+Name: classes.dex
+SHA1-Digest: ThvkFR06pJnBcqo13G2oNQ3bh+c=
+
+Name: res/layout/devicelist.xml
+SHA1-Digest: jEPgL2tRauwU6asJViJLfUoZOoA=
+
+Name: res/drawable/app_icon.png
+SHA1-Digest: g0SdwiCVld9B5/zRaAIX0h83OR8=
+
+Name: lib/armeabi-v7a/libn64.so
+SHA1-Digest: im5PDYMsXf1X2qbzhcG+mw942IM=
+
+Name: res/drawable/up_dir.png
+SHA1-Digest: 1VZe/9f4/5/obK2fabrMtguqof4=
+
+Name: lib/armeabi-v7a/libn64-audio.so
+SHA1-Digest: iF7wUI4v86EOFBGrjgB6wXPixP8=
+
+Name: res/menu/main_context.xml
+SHA1-Digest: Kcyputx+gM3Ztrv8f1hDN827MSE=
+
+Name: res/layout/cheat_list_item.xml
+SHA1-Digest: j/U9WntQnOaj2a9yu/kbeHIC7Co=
+
+Name: res/drawable/sdcard.png
+SHA1-Digest: zhRyjEd39KzpxLLO+jKl7JMMvsI=
+
+Name: res/drawable-nodpi-v4/dpad.png
+SHA1-Digest: GWew8EKzQqM6a/PjbDLn/P+uXzQ=
+
+Name: res/layout/seekbar_dialog.xml
+SHA1-Digest: ZIOn8gEpOFWJL9nwkTV8AyKfKs8=
+
+Name: res/drawable-nodpi-v4/tr_button_top.png
+SHA1-Digest: JRGSwfH53Asa+vyBKNV3WyjXXjY=
+
+Name: res/menu-v11/emulator.xml
+SHA1-Digest: 8O8UTaZeFvk89WRUhAJuwr5egKg=
+
+Name: res/drawable-nodpi-v4/start_button.png
+SHA1-Digest: 3+KoT4KO5TDQLkj3LbNPMVpYTmc=
+
+Name: lib/armeabi-v7a/libmupen64plus-rsp-hle.so
+SHA1-Digest: 1w0f2knEaKfM39Ut1peOUfBd7Vg=
+
+Name: res/layout/shortcut.xml
+SHA1-Digest: 1P0VZL7yi7UurLB+g0dg30IFIPk=
+
+Name: res/drawable-nodpi-v4/ab_buttons.png
+SHA1-Digest: RNp6t90YFt3cw3wosDOPnu4xJ24=
+
+Name: assets/legal.html
+SHA1-Digest: JPrJZqu6ZIzMrWsBGXbXMCfcws0=
+
+Name: res/drawable-hdpi-v4/app_icon.png
+SHA1-Digest: pJh+qfB+0YHpawe99hZ+hytvozM=
+
+Name: res/drawable-nodpi-v4/analog_stick_thumb.png
+SHA1-Digest: xZsspkJInjNe4oICxY2VIyeXi/U=
+
+Name: assets/mupen64plus.ini
+SHA1-Digest: QSabw8bP2jZvJam8teZFTyhR2mM=
+
+Name: AndroidManifest.xml
+SHA1-Digest: o5BREzu6NCQqUTVON08ZiX+n2yo=
+
+Name: res/menu/main.xml
+SHA1-Digest: r2OEZClC5EGTrO60DijE5LuBo0g=
+
+Name: res/layout/rename_profile.xml
+SHA1-Digest: UC/W89vTd0M+TjTAqxqdHYSztPg=
+
+Name: res/drawable-nodpi-v4/tz_button_bottom.png
+SHA1-Digest: bJQhHnIz4xDwdDY1iuM0Rqi/q0s=
+
+Name: lib/armeabi-v7a/libmupen64plus-core.so
+SHA1-Digest: ZaXKagYAgToY6EuNLT2jf/x0xZc=
+
+Name: res/menu/emulator.xml
+SHA1-Digest: r7EKgnyZOLTkG3BiZFtChoLvtwo=
+
+Name: res/drawable-hdpi-v4/ic_menu_refresh.png
+SHA1-Digest: RI7Bgz2Es7aFScXocThSKXvg3eU=
+
+Name: lib/armeabi-v7a/libn64-input.so
+SHA1-Digest: Qsj1sXYjmTWPef/jyq/1Wh15TnU=
+
+Name: assets/license.html
+SHA1-Digest: XqMo9BmLFRg8NIvSnRpwRMj+YWg=
+

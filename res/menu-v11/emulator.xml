@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@android:drawable/ic_menu_set_as" android:id="@id/menu_quick_load" android:title="@string/load_state" android:showAsAction="always" />
+    <item android:icon="@android:drawable/ic_menu_save" android:id="@id/menu_quick_save" android:title="@string/save_state" android:showAsAction="always" />
+    <item android:icon="@android:drawable/ic_menu_set_as" android:id="@id/menu_load_state" android:title="@string/load_state" />
+    <item android:icon="@android:drawable/ic_menu_save" android:id="@id/menu_save_state" android:title="@string/save_state" />
+    <item android:icon="@android:drawable/ic_menu_preferences" android:id="@id/menu_settings" android:title="@string/settings" />
+    <item android:icon="@android:drawable/ic_menu_recent_history" android:id="@id/menu_fast_forward" android:showAsAction="ifRoom" />
+    <item android:icon="@android:drawable/ic_menu_view" android:id="@id/menu_cheats" android:title="@string/cheats" />
+    <item android:icon="@android:drawable/ic_menu_revert" android:id="@id/menu_reset" android:title="@string/reset" />
+    <item android:icon="@android:drawable/ic_menu_close_clear_cancel" android:id="@id/menu_close" android:title="@string/close" />
+</menu>

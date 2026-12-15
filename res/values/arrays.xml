@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="file_chooser_filters">
+        <item>.v64</item>
+        <item>.z64</item>
+        <item>.n64</item>
+        <item>.zip</item>
+    </string-array>
+    <string-array name="frame_skip_entryvalues">
+        <item>auto</item>
+        <item>manual</item>
+    </string-array>
+    <string-array name="use_sensor_entryvalues">
+        <item>none</item>
+        <item>analog_stick</item>
+    </string-array>
+    <string-array name="vkeypad_scheme_entryvalues">
+        <item>analog</item>
+        <item>digital</item>
+    </string-array>
+    <string-array name="vkeypad_size_entryvalues">
+        <item>large</item>
+        <item>medium</item>
+        <item>small</item>
+    </string-array>
+    <string-array name="vkeypad_layout_entryvalues">
+        <item>bottom_bottom</item>
+        <item>top_bottom</item>
+        <item>bottom_top</item>
+        <item>top_top</item>
+    </string-array>
+    <string-array name="screen_orientation_entryvalues">
+        <item>landscape</item>
+        <item>reverse_landscape</item>
+        <item>sensor_landscape</item>
+    </string-array>
+    <string-array name="frame_skip_entries">
+        <item>Automatic</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="use_sensor_entries">
+        <item>None</item>
+        <item>Analog stick</item>
+    </string-array>
+    <string-array name="vkeypad_scheme_entries">
+        <item>With analog stick</item>
+        <item>With D-pad</item>
+    </string-array>
+    <string-array name="vkeypad_size_entries">
+        <item>Large</item>
+        <item>Medium</item>
+        <item>Small</item>
+    </string-array>
+    <string-array name="vkeypad_layout_entries">
+        <item>Bottom + Bottom</item>
+        <item>Top + Bottom</item>
+        <item>Bottom + Top</item>
+        <item>Top + Top</item>
+    </string-array>
+    <string-array name="screen_orientation_entries">
+        <item>Landscape</item>
+        <item>Reverse landscape</item>
+        <item>Sensor landscape</item>
+    </string-array>
+</resources>

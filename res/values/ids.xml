@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="tip" />
+    <id name="title" />
+    <id name="summary" />
+    <id name="image" />
+    <id name="ScanButton" />
+    <id name="WaitLayoutGroup" />
+    <id name="WaitLabelText" />
+    <id name="PairedDeviceLabel" />
+    <id name="PairedDeviceList" />
+    <id name="FoundDeviceLabel" />
+    <id name="FoundDeviceList" />
+    <id name="DeviceName" />
+    <id name="DeviceAddress" />
+    <id name="goto_sdcard" />
+    <id name="goto_parent" />
+    <id name="path" />
+    <id name="empty" />
+    <id name="name" />
+    <id name="value" />
+    <id name="seekbar" />
+    <id name="screenshot" />
+    <id name="detail" />
+    <id name="menu_quick_load" />
+    <id name="menu_quick_save" />
+    <id name="menu_load_state" />
+    <id name="menu_save_state" />
+    <id name="menu_settings" />
+    <id name="menu_fast_forward" />
+    <id name="menu_cheats" />
+    <id name="menu_reset" />
+    <id name="menu_close" />
+    <id name="menu_refresh" />
+    <id name="delete_rom" />
+</resources>

@@ -1,0 +1,8 @@
+*.keystore
+*.jks
+build/
+dist/
+*.apk
+*.idsig
+apktool.jar
+uber.jar

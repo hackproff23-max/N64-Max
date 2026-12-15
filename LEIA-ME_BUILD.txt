@@ -1,0 +1,10 @@
+COMO COMPILAR E ASSINAR (GitHub Actions)
+========================================
+1. Envie tudo com:  gitpush "N64oid 7.2 HD"
+2. No GitHub: Settings > Secrets and variables > Actions > New repository secret
+   KEYSTORE_BASE64 = saida de  base64 -w0 n64oid-release.keystore
+   KEY_ALIAS       = n64oid
+   KEY_PASS        = a senha da keystore
+3. Aba Actions > "Build N64oid HD" > Run workflow. O APK assinado sai em Artifacts.
+
+NUNCA suba o arquivo .keystore para o repositorio (o .gitignore ja bloqueia).

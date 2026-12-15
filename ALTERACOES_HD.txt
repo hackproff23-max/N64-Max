@@ -1,0 +1,20 @@
+N64OID 7.2 HD - REGISTRO DE ALTERACOES
+======================================
+
+1) res/drawable-nodpi-v4/*.png  (12 arquivos)
+   Botoes virtuais redesenhados em HD (fator 4x), mesmo visual e cores dos
+   originais. Gerados por tools/gen_hd.py (vetorial + supersampling).
+   Tamanhos: ab_buttons 112x48 -> 448x192; dpad 120 -> 480; c_buttons 100 -> 400;
+   analog_stick 117 -> 468; analog_stick_thumb 39 -> 156; start 45x32 -> 180x128;
+   gatilhos L/R/Z 80x40 -> 320x160.
+
+2) smali/com/androidemu/n64/input/vkeypad/k.smali  (construtor)
+   O tamanho do botao na tela = largura do PNG x escala x densidade, e os PNGs
+   sao carregados com inScaled=false. Como agora sao 4x maiores, a escala foi
+   dividida por 4.0 (const/high16 v1, 0x40800000 ; div-float/2addr v0, v1),
+   mantendo tamanho, posicao e area de toque IGUAIS ao original.
+   Se mudar o fator HD no gen_hd.py (variavel S), altere este valor tambem.
+
+Nao alterado: bibliotecas nativas (.so), manifest, salvamento, cheats, Bluetooth.
+
+Assinatura: v1+v2+v3 via uber-apk-signer (zipalign + apksigner).

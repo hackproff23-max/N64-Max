@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="#ff000000" android:id="@id/tip" android:background="#fff5f5b5" android:padding="0.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cheats_tip" />
+    <ListView android:id="@android:id/list" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="0.0sp" android:gravity="center" android:id="@android:id/empty" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

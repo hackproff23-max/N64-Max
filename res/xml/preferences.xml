@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidemu="http://androidemu.com/apk/res/android">
+    <PreferenceScreen android:title="@string/audio_video_settings">
+        <PreferenceCategory android:title="@string/audio_settings">
+            <CheckBoxPreference android:title="@string/enable_sound" android:key="enableSound" android:defaultValue="true" />
+            <com.androidemu.n64.SeekBarPreference android:title="@string/sound_volume" android:key="soundVolume" android:dependency="enableSound" android:defaultValue="100" />
+        </PreferenceCategory>
+        <PreferenceCategory android:title="@string/video_settings">
+            <CheckBoxPreference android:title="@string/stretch_to_fit" android:key="stretchToFit" android:defaultValue="true" />
+            <com.androidemu.n64.SeekBarPreference android:title="@string/max_frame_skips" android:key="maxFrameSkips" android:summary="@string/max_frame_skips_summary" android:defaultValue="3" androidemu:maxValue="10" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/input_settings">
+        <PreferenceScreen android:title="@string/key_mappings" android:key="keyMappings" android:summary="@string/key_mappings_summary" />
+        <PreferenceScreen android:title="@string/bluetooth_gamepads" android:key="btController" />
+        <CheckBoxPreference android:title="@string/enable_vkeypad" android:key="enableVKeypad" android:defaultValue="true" />
+        <PreferenceScreen android:title="@string/vkeypad_settings" android:summary="@string/vkeypad_settings_summary" android:dependency="enableVKeypad">
+            <CheckBoxPreference android:title="@string/enable_vibrator" android:key="enableVibrator" android:defaultValue="true" />
+            <PreferenceCategory android:title="@string/two_buttons_press">
+                <CheckBoxPreference android:title="@string/in_between_press" android:key="inBetweenPress" android:summary="@string/in_between_press_summary" />
+                <CheckBoxPreference android:title="@string/point_size_press" android:key="pointSizePress" android:summary="@string/point_size_press_summary" />
+                <com.androidemu.n64.SeekBarPreference android:title="@string/point_size_press_threshold" android:key="pointSizePressThreshold" android:dependency="pointSizePress" android:defaultValue="7" androidemu:maxValue="10" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/appearance">
+                <ListPreference android:entries="@array/vkeypad_scheme_entries" android:title="@string/vkeypad_scheme" android:key="vkeypadScheme" android:defaultValue="analog" android:entryValues="@array/vkeypad_scheme_entryvalues" />
+                <ListPreference android:entries="@array/vkeypad_size_entries" android:title="@string/vkeypad_size" android:key="vkeypadSize" android:defaultValue="medium" android:entryValues="@array/vkeypad_size_entryvalues" />
+                <com.androidemu.n64.SeekBarPreference android:title="@string/vkeypad_transparency" android:key="vkeypadTransparency" android:defaultValue="50" />
+                <PreferenceScreen android:title="@string/hide_controls" android:key="hideControls">
+                    <CheckBoxPreference android:title="@string/hide_dpad" android:key="hideDpad" />
+                    <CheckBoxPreference android:title="@string/hide_analog_stick" android:key="hideAnalogStick" />
+                    <CheckBoxPreference android:title="@string/hide_cbuttons" android:key="hideCButtons" />
+                    <CheckBoxPreference android:title="@string/hide_ab_buttons" android:key="hideABButtons" />
+                    <CheckBoxPreference android:title="@string/hide_start_button" android:key="hideStartButton" />
+                    <CheckBoxPreference android:title="@string/hide_triggers" android:key="hideTriggers" />
+                </PreferenceScreen>
+            </PreferenceCategory>
+            <ListPreference android:entries="@array/vkeypad_layout_entries" android:title="@string/vkeypad_layout" android:key="vkeypadLayout" android:defaultValue="bottom_bottom" android:entryValues="@array/vkeypad_layout_entryvalues" />
+            <CheckBoxPreference android:title="@string/always_at_corners" android:key="alwaysAtCorners" />
+        </PreferenceScreen>
+        <CheckBoxPreference android:title="@string/enable_rumble" android:key="enableRumble" android:summary="@string/enable_rumble_summary" />
+        <ListPreference android:entries="@array/use_sensor_entries" android:title="@string/use_sensor" android:key="useSensor" android:defaultValue="none" android:entryValues="@array/use_sensor_entryvalues" />
+        <com.androidemu.n64.SeekBarPreference android:title="@string/sensor_sensitivity" android:key="sensorSensitivity" android:defaultValue="7" androidemu:maxValue="10" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/engine_settings">
+        <CheckBoxPreference android:title="@string/enable_fog" android:key="enableFog" android:summary="@string/enable_fog_summary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/enable_external_textures" android:key="enableExternalTextures" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/other_settings">
+        <ListPreference android:entries="@array/screen_orientation_entries" android:title="@string/screen_orientation" android:key="screenOrientation" android:defaultValue="landscape" android:entryValues="@array/screen_orientation_entryvalues" />
+        <CheckBoxPreference android:title="@string/full_screen_mode" android:key="fullScreenMode" android:summary="@string/full_screen_mode_summary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/quick_load_on_start" android:key="quickLoadOnStart" android:summary="@string/quick_load_on_start_summary" android:defaultValue="false" />
+        <com.androidemu.n64.SeekBarPreference android:title="@string/fast_forward_speed" android:key="fastForwardSpeed" android:defaultValue="250" androidemu:minValue="10" androidemu:maxValue="300" />
+        <CheckBoxPreference android:title="@string/use_input_method" android:key="useInputMethod" android:summary="@string/use_input_method_summary" />
+        <PreferenceScreen android:title="@string/function_keys">
+            <com.androidemu.n64.input.KeyPreference android:title="@string/quick_load" android:key="quickLoadKey" />
+            <com.androidemu.n64.input.KeyPreference android:title="@string/quick_save" android:key="quickSaveKey" />
+            <com.androidemu.n64.input.KeyPreference android:title="@string/fast_forward" android:key="fastForwardKey" />
+            <com.androidemu.n64.input.KeyPreference android:title="@string/gameshark_button" android:key="gameSharkKey" />
+        </PreferenceScreen>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/app_about">
+        <PreferenceScreen android:title="@string/legal" android:key="legal" />
+        <PreferenceScreen android:title="@string/license" android:key="license" />
+    </PreferenceScreen>
+</PreferenceScreen>

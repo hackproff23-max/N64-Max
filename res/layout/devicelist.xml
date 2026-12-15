@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/ScanButton" android:padding="0.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/devicelist_scanfordevices" android:layout_weight="0.0" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/WaitLayoutGroup" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="center_vertical" android:id="@id/WaitLabelText" android:paddingLeft="0.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/devicelist_scanningfordevices" android:layout_weight="0.0" />
+        <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateOnly="true" android:layout_weight="0.0" />
+    </LinearLayout>
+    <TextView android:textColor="#ffffffff" android:id="@id/PairedDeviceLabel" android:background="#ff666666" android:paddingLeft="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/devicelist_paireddevices" />
+    <ListView android:id="@id/PairedDeviceList" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textColor="#ffffffff" android:id="@id/FoundDeviceLabel" android:background="#ff666666" android:paddingLeft="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/devicelist_founddevices" />
+    <ListView android:id="@id/FoundDeviceList" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

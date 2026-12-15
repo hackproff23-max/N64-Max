@@ -1,0 +1,147 @@
+==================================================
+N64OID 7.2 - RELATORIO TECNICO DE ENGENHARIA REVERSA
+==================================================
+
+1. IDENTIFICACAO
+Nome: N64oid 7.2
+Pacote Android: com.androidemu.n64
+Arquitetura nativa encontrada: armeabi-v7a (ARM 32-bit)
+Ferramenta de descompilacao: APKTool 3.0.3
+
+2. ESTRUTURA DO PROJETO
+AndroidManifest.xml: componentes e configuracoes Android.
+smali/: codigo Dalvik desmontado.
+res/: recursos visuais, menus e configuracoes.
+assets/: arquivos internos e configuracoes do emulador.
+lib/: bibliotecas nativas compiladas.
+original/: arquivos originais preservados.
+apktool.yml: metadados do APKTool.
+
+3. COMPONENTES ANDROID IDENTIFICADOS
+MainActivity: tela principal.
+EmulatorActivity: execucao dos jogos.
+EmulatorService: servico do emulador.
+EmulatorSettings: configuracoes.
+CheatsActivity: sistema de cheats.
+StateSlotsActivity: estados de salvamento.
+HelpActivity: ajuda.
+KeyMappingSettings: mapeamento dos controles.
+KeyProfilesActivity: perfis de controles.
+BluezSettings: configuracoes Bluetooth.
+DeviceScanActivity: busca de dispositivos.
+
+4. SISTEMA DE CONTROLES
+Diretorio:
+res/drawable-nodpi-v4/
+
+Arquivos:
+dpad.png
+ab_buttons.png
+c_buttons.png
+analog_stick.png
+analog_stick_thumb.png
+start_button.png
+tl_button_top.png
+tl_button_bottom.png
+tr_button_top.png
+tr_button_bottom.png
+tz_button_top.png
+tz_button_bottom.png
+
+Classes:
+smali/com/androidemu/n64/input/vkeypad/VKeypad.smali
+smali/com/androidemu/n64/input/vkeypad/Control.smali
+smali/com/androidemu/n64/EmulatorActivity.smali
+
+O VKeypad gerencia os controles virtuais.
+Control possui logica de desenho e deteccao de toque.
+EmulatorActivity integra os controles a tela do jogo.
+
+5. INTERFACE E MENUS
+Menu principal:
+res/menu/main.xml
+
+Menu do emulador:
+res/menu/emulator.xml
+
+Recursos de configuracao:
+res/xml/preferences.xml
+res/values/arrays.xml
+res/values/strings.xml
+
+Opcoes identificadas no menu do emulador:
+- Carregar estado.
+- Salvar estado.
+- Configuracoes.
+- Avanco rapido.
+- Cheats.
+- Reiniciar.
+- Fechar.
+
+Layouts XML encontrados:
+cheat_list.xml
+cheat_list_group.xml
+cheat_list_item.xml
+devicelist.xml
+devicelist_item.xml
+file_chooser.xml
+rename_profile.xml
+seekbar_dialog.xml
+shortcut.xml
+state_slot_item.xml
+
+Nao foram encontrados layouts XML tradicionais para a tela principal
+ou para a tela do jogo na listagem analisada.
+Investigar se sao criadas programaticamente.
+
+6. BIBLIOTECAS NATIVAS
+Diretorio: lib/armeabi-v7a/
+
+libn64.so
+libn64-audio.so
+libn64-video.so
+libn64-input.so
+libmupen64plus-core.so
+libmupen64plus-rsp-hle.so
+
+O projeto utiliza componentes nativos relacionados ao Mupen64Plus.
+Investigar a comunicacao entre Smali e bibliotecas JNI.
+
+7. ASSETS
+mupen64plus.ini
+mupencheat.txt
+legal.html
+license.html
+
+8. OBJETIVOS DA ANALISE
+- Mapear completamente a interface.
+- Identificar o funcionamento da biblioteca de jogos.
+- Identificar as opcoes graficas.
+- Investigar resolucao e proporcao da tela.
+- Mapear os controles virtuais e sua configuracao.
+- Investigar suporte a controles Bluetooth.
+- Identificar configuracoes de audio.
+- Investigar desempenho e compatibilidade.
+- Identificar possibilidades de personalizacao visual.
+
+9. INSTRUCOES OBRIGATORIAS
+- Examinar o projeto antes de modificar.
+- Nao presumir que Smali seja codigo Java original.
+- Nao remover funcionalidades existentes sem autorizacao.
+- Preservar as bibliotecas nativas originais.
+- Nao substituir bibliotecas sem verificar compatibilidade.
+- Preservar salvamento, carregamento e controles.
+- Documentar todos os arquivos modificados.
+- Fazer alteracoes pequenas e organizadas.
+- Verificar referencias de recursos e IDs.
+- Evitar alteracoes que comprometam Android 8.0.
+- Informar riscos e dependencias antes de grandes mudancas.
+
+10. OBSERVACAO
+Este relatorio registra descobertas confirmadas durante a
+inspecao inicial. Nem todas as funcoes internas foram
+completamente analisadas. O Claude deve continuar a
+investigacao antes de propor modificacoes.
+
+FIM DO RELATORIO
+==================================================
