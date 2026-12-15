@@ -123,6 +123,29 @@ public final class RomPicker {
         return false;
     }
 
+    private static boolean zipHasRom(ContentResolver cr, Uri uri) {
+        android.os.ParcelFileDescriptor pfd = null;
+        java.util.zip.ZipFile zf = null;
+        try {
+            pfd = cr.openFileDescriptor(uri, "r");
+            if (pfd == null) return false;
+            zf = new java.util.zip.ZipFile("/proc/self/fd/" + pfd.getFd());
+            java.util.Enumeration<? extends java.util.zip.ZipEntry> en = zf.entries();
+            while (en.hasMoreElements()) {
+                java.util.zip.ZipEntry ze = en.nextElement();
+                if (ze.isDirectory()) continue;
+                String n = ze.getName().toLowerCase();
+                if (n.endsWith(".z64") || n.endsWith(".n64") || n.endsWith(".v64")) return true;
+            }
+        } catch (Exception e) {
+            return false;
+        } finally {
+            try { if (zf != null) zf.close(); } catch (Exception e) { }
+            try { if (pfd != null) pfd.close(); } catch (Exception e) { }
+        }
+        return false;
+    }
+
     private static void walk(ContentResolver cr, Uri tree, String docId, List<Rom> out, int depth) {
         if (depth > 8 || out.size() > 500) return;
         List<String> dirs = new ArrayList<String>();
@@ -142,9 +165,11 @@ public final class RomPicker {
                 if (DocumentsContract.Document.MIME_TYPE_DIR.equals(mime)) {
                     if (!name.startsWith(".")) dirs.add(id);
                 } else if (isRom(name)) {
+                    Uri du = DocumentsContract.buildDocumentUriUsingTree(tree, id);
+                    if (name.toLowerCase().endsWith(".zip") && !zipHasRom(cr, du)) continue;
                     Rom r = new Rom();
                     r.name = name;
-                    r.uri = DocumentsContract.buildDocumentUriUsingTree(tree, id);
+                    r.uri = du;
                     out.add(r);
                 }
             }
